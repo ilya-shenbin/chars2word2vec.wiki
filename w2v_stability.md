@@ -25,8 +25,9 @@ w2v тренировался на корпусе all_mid от Ильи с раз
 ![](https://github.com/ilya-shenbin/chars2word2vec/blob/master/w2v_stability/wiki_figs/plot_dv.png)
 Здесь в точке 0 выброс, не надо на него смотреть. Поленился выкидывать модель с другой инициализацией, которая была нужна в предыдущих двух случаях.
 
-
 ***
+Напоследок посмотрим, как min_count влияет на значение метрики в нуле, т.е. когда модели обучены на одном и том же корпусе, но при разной инициализации.
+![](https://github.com/ilya-shenbin/chars2word2vec/blob/master/w2v_stability/wiki_figs/plot_mincount.png)
 
 ***
 
